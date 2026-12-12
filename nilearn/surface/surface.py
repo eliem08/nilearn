@@ -29,8 +29,8 @@ from nilearn._utils.param_validation import (
 )
 from nilearn._utils.path_finding import resolve_globbing
 from nilearn.surface._cifti import (
-    _cifti_img_to_polydata,
-    _load_cifti_img,
+    cifti_img_to_polydata,
+    load_cifti_img,
 )
 
 
@@ -756,8 +756,8 @@ class SurfaceImage:
         >>> img
         <SurfaceImage (8, 2)>
         """
-        cifti_img = _load_cifti_img(cifti_img)
-        data = _cifti_img_to_polydata(cifti_img, fill_value=fill_value)
+        cifti_img = load_cifti_img(cifti_img)
+        data = cifti_img_to_polydata(cifti_img, fill_value=fill_value)
         return cls(mesh=mesh, data=data, dtype=dtype)
 
 

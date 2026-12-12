@@ -17,7 +17,7 @@ _CIFTI_CORTEX_STRUCTURES = {
 }
 
 
-def _load_cifti_img(cifti_img) -> Cifti2Image:
+def load_cifti_img(cifti_img) -> Cifti2Image:
     """Load a CIFTI-2 image from a file or return it as is.
 
     Parameters
@@ -92,7 +92,7 @@ def _validate_cifti(cifti_img) -> BrainModelAxis:
     return brain_model_axis
 
 
-def _cifti_img_to_polydata(cifti_img, fill_value=0) -> dict[str, np.ndarray]:
+def cifti_img_to_polydata(cifti_img, fill_value=0) -> dict[str, np.ndarray]:
     """Extract left and right cortex data from a CIFTI-2 image.
 
     Parameters
